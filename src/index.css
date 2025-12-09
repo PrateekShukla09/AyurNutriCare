@@ -1,0 +1,136 @@
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-elegant);
+}
+
+.text-light-emphasis {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.bg-gradient-ayur {
+  background: linear-gradient(135deg, var(--ayur-green), var(--ayur-gold)) !important;
+}
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Custom button styles */
+.btn-success {
+  background: linear-gradient(135deg, var(--ayur-green), #047857);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #047857, var(--ayur-green));
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-elegant);
+}
+
+.btn-outline-success {
+  border-color: var(--ayur-green);
+  color: var(--ayur-green);
+}
+
+.btn-outline-success:hover {
+  background-color: var(--ayur-green);
+  border-color: var(--ayur-green);
+}
+
+/* Custom card styles */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation styles */
+.navbar-brand {
+  font-weight: 700;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--ayur-green) !important;
+}
+
+/* Progress bar custom styles */
+.progress {
+  background-color: rgba(5, 150, 105, 0.1);
+  border-radius: 8px;
+}
+
+.progress-bar {
+  border-radius: 8px;
+}
+
+/* Badge custom styles */
+.badge {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .display-5 {
+    font-size: 1.75rem;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ayur-green);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #047857;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2), 0 0 12px rgba(5, 150, 105, 0.3) !important;
+}
